@@ -1,0 +1,6 @@
+# Copy this file to db.properties (same folder) and fill in your MySQL details.
+# db.properties is read by DatabaseConnection when the app starts.
+# Do not share or submit db.properties - it contains your password.
+DB_URL=jdbc:mysql://localhost:3306/event_registration_db?useSSL=false&allowPublicKeyRetrieval=true
+DB_USER=root
+DB_PASSWORD=your_mysql_password

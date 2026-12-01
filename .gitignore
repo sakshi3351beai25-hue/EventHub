@@ -1,0 +1,6 @@
+# Local MySQL password - never commit or share
+db.properties
+
+# Build output
+target/
+.DS_Store
